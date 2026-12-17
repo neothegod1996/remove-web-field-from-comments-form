@@ -1,10 +1,10 @@
 === Remove Web Field From Comments Form ===
 Contributors: carlosmr96
 Donate link: https://www.paypal.me/carlosmr96/5
-Tags: web, website, field, comment, comments, form, url, remove, hide
+Tags: web, website, field, comment, comments
 Requires at least: 4.0
-Tested up to: 6.1.1
-Stable tag: 4.3
+Tested up to: 7.2
+Stable tag: 1.0.2
 Requires PHP: 5.2.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -13,7 +13,7 @@ This plugin adds a new setting in the last position of Settings > General, this 
 
 == Description ==
 
-“Remove Web Field From Comments Form” is a small plugin that allows you remove the web field from all the comments forms so you will never have to deal again with unwanted website links. You can activate it by checking the checkbox at the bottom of Settings > General. This plugin wont work if the value is already defined elsewhere to avoid errors.
+“Remove Web Field From Comments Form” is a small plugin that allows you remove the web field from all the comments forms in the standard WordPress comment form. Existing links and custom forms are not changed. You can activate it by checking the checkbox at the bottom of Settings > General.
 
 == Installation ==
 
@@ -55,8 +55,15 @@ If you have defined the value elsewhere the plugin wont work to avoid errors.
 
 == Changelog ==
 
+= 1.0.2 =
+* Maintenance candidate: validation, compatibility handling, accessibility, translations and release metadata.
+
+
 == Upgrade Notice ==
 
 == Features ==
 
 * Allow to remove the web field from comments form.
+== Maintenance notes ==
+
+This version is a maintenance candidate pending validation before publication.
